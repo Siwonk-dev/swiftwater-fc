@@ -1,0 +1,120 @@
+/* Swiftwater FC - style.css
+   Loaded AFTER Bootstrap, so these rules override Bootstrap's defaults. */
+
+/* ---------- colours used on the site ----------
+   sky blue  #4FB3E8   ocean blue #1E78B4   navy #0B2A4A
+   light blue #EAF6FD  accent yellow #FFC93C                */
+
+body {
+  background-color: #EAF6FD;
+  color: #0B2A4A;
+}
+
+h1, h2, h3, h4, h5 {
+  color: #0B2A4A;
+  font-weight: 700;
+}
+
+/* ---------- navbar ---------- */
+.swift-navbar {
+  background-color: #0B2A4A;
+}
+
+.swift-navbar .navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.swift-navbar .nav-link.active {
+  border-bottom: 3px solid #FFC93C;
+}
+
+/* ---------- buttons (override Bootstrap's blue) ---------- */
+.btn-swift {
+  background-color: #FFC93C;
+  color: #0B2A4A;
+  font-weight: 700;
+  border: none;
+}
+
+.btn-swift:hover {
+  background-color: #ffd76b;
+  color: #0B2A4A;
+}
+
+.btn-outline-swift {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.btn-outline-swift:hover {
+  background-color: #ffffff;
+  color: #0B2A4A;
+}
+
+/* ---------- hero ---------- */
+.hero {
+  background: linear-gradient(135deg, #0B2A4A 0%, #1E78B4 100%);
+  color: #ffffff;
+  padding: 90px 0;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 3rem;
+}
+
+/* ---------- cards ---------- */
+.card {
+  border: none;
+  border-top: 4px solid #4FB3E8;
+}
+
+.card:hover {
+  box-shadow: 0 6px 16px rgba(11, 42, 74, 0.25);
+}
+
+.match-score {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1E78B4;
+}
+
+/* ---------- section with sky blue background ---------- */
+.band {
+  background-color: #4FB3E8;
+  color: #0B2A4A;
+  padding: 40px 0;
+}
+
+/* ---------- footer ---------- */
+.swift-footer {
+  background-color: #0B2A4A;
+  color: #ffffff;
+  padding: 25px 0;
+  font-size: 0.9rem;
+}
+
+.swift-footer a {
+  color: #ffffff;
+}
+
+/* ---------- smaller screens ---------- */
+@media (max-width: 576px) {
+  .hero {
+    padding: 50px 0;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
+
+/* Squad page: big shirt number on each player card */
+.shirt-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1E78B4;
+  margin-bottom: 0.25rem;
+}

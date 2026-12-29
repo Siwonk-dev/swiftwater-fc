@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swiftwater FC | Football Club on the Coast</title>
+  <meta name="description" content="Swiftwater FC is a coastal football club. See the next match, latest results and news, meet the squad and join as a member.">
+
+  <!-- Bootstrap first, then our own CSS so it can override Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation (same on every page) ===== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark swift-navbar">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">SWIFTWATER FC</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="first-team-squad.html">Squad</a></li>
+            <li class="nav-item"><a class="nav-link" href="fixtures-results.html">Fixtures</a></li>
+            <li class="nav-item"><a class="nav-link" href="tickets-membership.html">Membership</a></li>
+            <li class="nav-item"><a class="nav-link" href="club-news.html">News</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero text-center">
+      <div class="container">
+        <h1>Swiftwater FC</h1>
+        <!-- TODO: write your own tagline and short club description -->
+        <p class="lead">Fast tides. Faster football.</p>
+        <a href="tickets-membership.html" class="btn btn-swift btn-lg me-2">Join the club</a>
+        <a href="fixtures-results.html" class="btn btn-outline-swift btn-lg">View fixtures</a>
+      </div>
+    </section>
+
+    <!-- ===== Next match ===== -->
+    <section class="band">
+      <div class="container text-center">
+        <h2>Next match</h2>
+        <!-- TODO: use your own fixture data (date, opponent, venue) -->
+        <p class="fs-4 mb-1">Swiftwater FC vs [Opponent]</p>
+        <p class="mb-3">[Date] | [Kick-off time] | [Stadium]</p>
+        <a href="tickets-membership.html" class="btn btn-swift">Get tickets</a>
+      </div>
+    </section>
+
+    <!-- ===== Latest results ===== -->
+    <section class="container py-5">
+      <h2 class="mb-4">Latest results</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+
+        <div class="col">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <p class="mb-1">[Competition] | [Date]</p>
+              <p class="match-score">[Score]</p>
+              <p class="mb-0">Swiftwater FC v [Opponent]</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TODO: copy the card above for result 2 and result 3 -->
+
+      </div>
+    </section>
+
+    <!-- ===== News ===== -->
+    <section class="container pb-5">
+      <h2 class="mb-4">Club news</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">[News headline]</h3>
+              <p class="card-text">[Two short sentences about the story.]</p>
+              <a href="club-news.html" class="card-link">Read more</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TODO: copy the card above for two more news stories -->
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="swift-footer">
+    <div class="container text-center">
+      <p class="mb-1">&copy; 2026 Swiftwater FC. A fictional club created for a college assignment.</p>
+      <p class="mb-0">
+        <a href="index.html">Home</a> |
+        <a href="first-team-squad.html">Squad</a> |
+        <a href="fixtures-results.html">Fixtures</a> |
+        <a href="tickets-membership.html">Membership</a> |
+        <a href="club-news.html">News</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts at the bottom, just before </body> -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
